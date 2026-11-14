@@ -4,6 +4,12 @@
 #   authors: "N. Talukdar and <strong>J. Weichert</strong>"
 #   venue: ACM Technical Symposium on Computer Science Education (SIGCSE) 2027
 
+- name: ai_ethics_evolution
+  title: "Exploring the Evolution of AI Ethics in CS Ethics Courses"
+  authors: "<strong>J. Weichert</strong>, M. Cheng, D. Kim, Q. Zhu, and H. Eldardiry"
+  venue: Computer Science Education
+  url: https://doi.org/10.1080/08993408.2026.2761262
+  year: 2026
 - name: ai_alignment_lab
   title: "Exploring the AI Principles-to-Practices Gap with an Interactive AI Alignment Lab"
   authors: "<strong>J. Weichert</strong>"

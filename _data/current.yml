@@ -1,12 +1,12 @@
 - type: Book
-  title: Data Empire
-  author: Roopika Risam
+  title: "Coding Capitalism: Computers and the Remaking of the Postwar US Economy"
+  author: Devin Kennedy
 - type: Book
-  title: "The New Jim Crow: Mass Incarceration in the Age of Colorblindness"
-  author: Michelle Alexander
-- type: Food
-  food: Oysters
-  emoji: 🦪
+  title: "High Tension: FDR's Battle to Power America"
+  author: John A. Riggs
 - type: Food
   food: Homemade Pasta
   emoji: 🍝
+- type: Food
+  food: Patatas Bravas
+  emoji: 🥔
