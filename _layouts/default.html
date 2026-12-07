@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.page_title }}</title>
+
+    <link rel="shortcut icon" href="./assets/images/favicon-new.ico" type="image/x-icon">
+   
+
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <script src="./assets/js/scroll.js"></script>
+
+    <style>
+
+        h2 {
+            display: flex;
+            align-items: center;
+        }
+        h2::after {
+            content: '';
+            height: 0.3em;
+            flex: 1;
+            margin-left: 1em;
+        }
+
+    </style>
+
+</head>
+<body>
+    <div id="top"></div>
+    <header>
+
+        <a href="{{ site.url }}"><h1>James Weichert</h1></a>
+
+        <h1 class="text-center" style="font-size: 2em; margin-top: 0; margin-bottom: 0.5em">{{ page.title }}</h1>
+
+        <div id="nav" class="flex">
+            <a onclick="smoothScroll('books')"><div class="about-c nav-link">Books</div></a>
+            <a onclick="smoothScroll('teaching')"><div class="teaching-c nav-link">Teaching</div></a>
+            <a onclick="smoothScroll('research')"><div class="research-c nav-link">Research</div></a>
+        </div>
+    </header>
+
+    <main>
+
+        {{ content }}
+
+        {% include footer.html %}
+
+    </main>
+
+</body>
+</html>

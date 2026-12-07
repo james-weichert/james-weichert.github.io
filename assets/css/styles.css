@@ -78,6 +78,34 @@ li::before {
 	border-radius: 0.2em;
 }
 
+.red {
+	color: var(--red);
+}
+.red::after {
+	background-color: var(--red);
+}
+
+.blue {
+	color: var(--blue);
+}
+.blue::after {
+	background-color: var(--blue);
+}
+
+.green {
+	color: var(--green);
+}
+.green::after {
+	background-color: var(--green);
+}
+
+.orange {
+	color: var(--orange);
+}
+.orange::after {
+	background-color: var(--orange);
+}
+
 .link {
 	color: #5A80AF;
 }
@@ -367,6 +395,13 @@ main {
 
 .text-center {
 	text-align: center;
+}
+
+.center {
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+	background-color: yellow;
 }
 
 

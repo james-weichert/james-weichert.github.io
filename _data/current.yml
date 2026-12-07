@@ -1,12 +1,15 @@
 - type: Book
-  title: "Coding Capitalism: Computers and the Remaking of the Postwar US Economy"
-  author: Devin Kennedy
+  title: "Kingdom of Characters: The Language Revolution That Made China Modern"
+  author: Jing Tsu
+# - type: Book
+#   title: "Coding Capitalism: Computers and the Remaking of the Postwar US Economy"
+#   author: Devin Kennedy
 - type: Book
   title: "High Tension: FDR's Battle to Power America"
   author: John A. Riggs
 - type: Food
-  food: Homemade Pasta
-  emoji: 🍝
+  food: Katsu
+  emoji: 🍚
 - type: Food
   food: Patatas Bravas
   emoji: 🥔
