@@ -29,15 +29,15 @@ show_oh: true
 
 quarter: autumn
 
-course_1: CSE 160
-course_1_url: https://cs.uw.edu/160
-course_2: CSE 480
-course_2_url: https://cs.uw.edu/480
+course_1: CSE 170
+course_1_url: https://cs.uw.edu/170
+course_2: CSE 390H
+course_2_url: https://cs.uw.edu/390h
 
 email: "jamespw [at] washington [dot] edu"
 office: CSE 456
-oh: "Wednesdays 11am - 12pm, Thursdays 11:30am - 12:30pm"
-coffee_chats: "Mondays 1:30 - 3pm in CSE 456"
+oh: "Wednesdays 11am - 12pm"
+coffee_chats: "Mondays 11am - 1pm in CSE 456"
 
 # Exclude from processing.
 # The following items will not be processed, by default.

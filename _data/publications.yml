@@ -1,9 +1,18 @@
-# 2026
-# - name: artifacts_sigcse
-#   title: "Surfacing and Evaluating Social Impacts of Computing with Student-Generated Ethics Artifacts"
-#   authors: "N. Talukdar and <strong>J. Weichert</strong>"
-#   venue: ACM Technical Symposium on Computer Science Education (SIGCSE) 2027
+# 2027
+- name: artifacts_sigcse
+  title: "Surfacing and Evaluating Social Impacts of Computing with Student-Generated Ethics Artifacts"
+  authors: "N. Talukdar and <strong>J. Weichert</strong>"
+  venue: ACM Technical Symposium on Computer Science Education (SIGCSE) 2027
+  year: 2027
+  note: Forthcoming
 
+# 2026
+- name: critical_ai_pedagogy_preprint
+  title: "Towards a Critical Pedagogy for AI Literacy"
+  authors: "<strong>J. Weichert</strong>, B.C.G. Lee, and N. Alterman"
+  year: 2026
+  url: https://arxiv.org/abs/2612.23202
+  venue: Arxiv
 - name: ai_ethics_evolution
   title: "Exploring the Evolution of AI Ethics in CS Ethics Courses"
   authors: "<strong>J. Weichert</strong>, M. Cheng, D. Kim, Q. Zhu, and H. Eldardiry"

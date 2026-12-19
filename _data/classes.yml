@@ -1,17 +1,28 @@
 # University of Washington
 
+- course: CSE 170
+  name: Principles, Applications, and Impacts of Artificial Intelligence
+  university: University of Washington
+  uni: uw
+  url: https://courses.cs.washington.edu/courses/cse170/27wi/
+  terms: Winter 2027
+- course: CSE 390H
+  name: CSE 12X Honors Seminar
+  university: University of Washington
+  uni: uw
+  terms: Winter 2027
 - course: CSE 160
   name: Data Programming
   university: University of Washington
   uni: uw
-  url: https://courses.cs.washington.edu/courses/cse160/
-  terms: Winter 2026, Autumn 2026
+  url: https://courses.cs.washington.edu/courses/cse160/26au/
+  terms: Autumn 2026, Winter 2026
 - course: CSE 480
   name: Computer Ethics Seminar
   university: University of Washington
   uni: uw
-  url: https://cs.washington.edu/cse480/
-  terms: Spring 2026, Winter 2026, Autumn 2026
+  url: https://courses.cs.washington.edu/courses/cse480/26au/
+  terms: Autumn 2026, Spring 2026, Winter 2026
 - course: CSE 473
   name: Introduction to Artificial Intelligence
   university: University of Washington
@@ -23,7 +34,7 @@
   university: University of Washington
   uni: uw
   url: https://cs.uw.edu/391
-  terms: Spring 2026, Summer 2026
+  terms: Summer 2026, Spring 2026
 - course: CSE 121
   name: Introduction to Computer Programming I
   university: University of Washington
