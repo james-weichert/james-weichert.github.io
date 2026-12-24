@@ -19,6 +19,12 @@
   venue: Computer Science Education
   url: https://doi.org/10.1080/08993408.2026.2761262
   year: 2026
+- name: iticse_ai_literacy
+  title: "Generative AI Literacy for Computing Students: A Proposal for Learning Outcomes and Activities"
+  authors: "B. Pereira Cipriano, O. Petrovska, N. Pombo, R. Glassey, L. Battestilli, L. Farinetti, M. Kasinidou, O. Olayinka, A. Shah, A. Steinmaurer, R. Vaidhiyanathan, and <strong>J. Weichert</strong>"
+  venue: ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE) 2026
+  url: https://doi.org/10.1145/3848037.3872155
+  year: 2026
 - name: ai_alignment_lab
   title: "Exploring the AI Principles-to-Practices Gap with an Interactive AI Alignment Lab"
   authors: "<strong>J. Weichert</strong>"
